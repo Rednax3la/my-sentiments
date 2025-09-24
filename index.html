@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Artist's Struggle</title>
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-1.2.1&auto=format&fit=crop&w=32&q=80">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ed 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .intro {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            color: #555;
+        }
+        
+        .message-section {
+            margin-bottom: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .text-block {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #8a6d3b;
+        }
+        
+        .image-section {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .art-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .art-image:hover {
+            transform: translateY(-5px);
+        }
+        
+        .quote {
+            font-style: italic;
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .quote:before, .quote:after {
+            content: """;
+            font-size: 4rem;
+            color: #8a6d3b;
+            opacity: 0.3;
+            position: absolute;
+        }
+        
+        .quote:before {
+            top: 10px;
+            left: 20px;
+        }
+        
+        .quote:after {
+            bottom: 10px;
+            right: 20px;
+        }
+        
+        .conclusion {
+            background: #8a6d3b;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        
+        .sign-off {
+            text-align: center;
+            padding: 40px 30px;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            border-radius: 8px;
+            margin-top: 30px;
+            font-style: italic;
+        }
+        
+        .sign-off .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .sign-off .title {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            header {
+                padding: 40px 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .image-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .sign-off .name {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>The Starving Artist</h1>
+            <p class="subtitle">A reflection on the gap between creation and consumption</p>
+        </header>
+        
+        <section class="content">
+            <div class="intro">
+                <p>Instead of pasting a long message in our group chat, I created this page to share my thoughts.</p>
+                <p><em>(Besides my reluctance to post a long paragraph on the group, I'm becoming more drawn to tech as opposed to Art because of the struggle involved in being the 'starving artist' — hence this website.)</em></p>
+            </div>
+            
+            <div class="message-section">
+                <div class="text-block">
+                    <p>Wagwan people, I love this discussion.</p>
+                    <p>I agree with a lot of what's been said – pricing, audience, visibility, the sheer expense of materials.</p>
+                </div>
+                
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Artist's tools" class="art-image">
+                </div>
+                
+                <div class="text-block">
+                    <p>I've been thinking about something a little more... philosophical that might explain why these problems are so persistent.</p>
+                    <p>I think there's a massive, often invisible, empathy and knowledge gap between the artist and the potential buyer.</p>
+                </div>
+                
+                <div class="quote">
+                    As an artist, you're not just selling an object. You're selling all the hours, the cost, the failed attempts, and a piece of yourself.
+                </div>
+                
+                <div class="image-section">
+                    <img src="https://images.unsplash.com/photo-1578926375605-eaf7559b1458?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Artist working" class="art-image">
+                </div>
+                
+                <div class="text-block">
+                    <p>But a buyer just sees a price tag. They don't feel the journey behind it. So when people say "just price it lower" or "just sell online," it feels like they're missing the point entirely. They don't get that you're pricing your life, not just a product.</p>
+                </div>
+                
+                <div class="text-block">
+                    <p>That's why the "starving artist" is so real. It's not just about marketing; it's about a world that struggles to understand the real value of what we do.</p>
+                </div>
+      
+                <div class="text-block">
+                    <p>I recently lost a potential client to the idea that it would be cheaper and flawless to just print and frame a photo, as opposed to having an 'overpriced' drawn/painted portrait.</p></div>
+                
+                <div class="image-section">
+                    <img src="https://johndyergallery.com/cdn/shop/articles/art-gallery-art-buy-online-john-dyer-gallery_1600x.jpg?v=1712248303" alt="Art gallery" class="art-image">
+                </div>
+                
+                  <div class="conclusion">
+                    <p>While the average Kenyan isn't comfortable chucking those few thousands because they don't see the point, the art that does sell is often the rare piece that can bridge that gap and make someone feel that story instantly. I could lie and say only one in ten of all artists make that cut, but y'all know I'm probably right.</p>
+                </div>
+                
+                <!-- Added sign-off section -->
+                <div class="sign-off">
+                    <div class="name">REDNAXELA</div>
+                    <div class="title">Your friendly neighbourhood artist/tech bro</div>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Created to share thoughts on the artist's struggle • 2025</p>
+        </footer>
+    </div>
+</body>
+</html>
